@@ -1,0 +1,13 @@
+D:\workspace\UserStorage\bin\Debug\netcoreapp2.1\ConsoleApp5.deps.json
+D:\workspace\UserStorage\bin\Debug\netcoreapp2.1\ConsoleApp5.runtimeconfig.json
+D:\workspace\UserStorage\bin\Debug\netcoreapp2.1\ConsoleApp5.runtimeconfig.dev.json
+D:\workspace\UserStorage\bin\Debug\netcoreapp2.1\ConsoleApp5.dll
+D:\workspace\UserStorage\bin\Debug\netcoreapp2.1\ConsoleApp5.pdb
+D:\workspace\UserStorage\obj\Debug\netcoreapp2.1\ConsoleApp5.csproj.AssemblyReference.cache
+D:\workspace\UserStorage\obj\Debug\netcoreapp2.1\ConsoleApp5.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\UserStorage\obj\Debug\netcoreapp2.1\ConsoleApp5.AssemblyInfoInputs.cache
+D:\workspace\UserStorage\obj\Debug\netcoreapp2.1\ConsoleApp5.AssemblyInfo.cs
+D:\workspace\UserStorage\obj\Debug\netcoreapp2.1\ConsoleApp5.csproj.CoreCompileInputs.cache
+D:\workspace\UserStorage\obj\Debug\netcoreapp2.1\ConsoleApp5.dll
+D:\workspace\UserStorage\obj\Debug\netcoreapp2.1\ConsoleApp5.pdb
+D:\workspace\UserStorage\obj\Debug\netcoreapp2.1\ConsoleApp5.genruntimeconfig.cache

@@ -1,0 +1,13 @@
+D:\workspace\UnmanagedMap\bin\Debug\netcoreapp2.1\UnmanagedMap.deps.json
+D:\workspace\UnmanagedMap\bin\Debug\netcoreapp2.1\UnmanagedMap.runtimeconfig.json
+D:\workspace\UnmanagedMap\bin\Debug\netcoreapp2.1\UnmanagedMap.runtimeconfig.dev.json
+D:\workspace\UnmanagedMap\bin\Debug\netcoreapp2.1\UnmanagedMap.dll
+D:\workspace\UnmanagedMap\bin\Debug\netcoreapp2.1\UnmanagedMap.pdb
+D:\workspace\UnmanagedMap\obj\Debug\netcoreapp2.1\UnmanagedMap.csproj.AssemblyReference.cache
+D:\workspace\UnmanagedMap\obj\Debug\netcoreapp2.1\UnmanagedMap.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\UnmanagedMap\obj\Debug\netcoreapp2.1\UnmanagedMap.AssemblyInfoInputs.cache
+D:\workspace\UnmanagedMap\obj\Debug\netcoreapp2.1\UnmanagedMap.AssemblyInfo.cs
+D:\workspace\UnmanagedMap\obj\Debug\netcoreapp2.1\UnmanagedMap.csproj.CoreCompileInputs.cache
+D:\workspace\UnmanagedMap\obj\Debug\netcoreapp2.1\UnmanagedMap.dll
+D:\workspace\UnmanagedMap\obj\Debug\netcoreapp2.1\UnmanagedMap.pdb
+D:\workspace\UnmanagedMap\obj\Debug\netcoreapp2.1\UnmanagedMap.genruntimeconfig.cache

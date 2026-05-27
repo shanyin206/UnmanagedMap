@@ -1,0 +1,5 @@
+D:\workspace\UserStorage\obj\Debug\net6.0\UserStorage.csproj.AssemblyReference.cache
+D:\workspace\UserStorage\obj\Debug\net6.0\UserStorage.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\UserStorage\obj\Debug\net6.0\UserStorage.AssemblyInfoInputs.cache
+D:\workspace\UserStorage\obj\Debug\net6.0\UserStorage.AssemblyInfo.cs
+D:\workspace\UserStorage\obj\Debug\net6.0\UserStorage.csproj.CoreCompileInputs.cache
